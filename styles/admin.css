@@ -1,0 +1,196 @@
+/* Responsive Web Admin Dashboard */
+.admin-shell {
+  display: flex;
+  min-height: calc(100vh - 54px);
+  background: var(--gc-bg);
+}
+
+.admin-sidebar {
+  width: 250px;
+  background: var(--gc-navy);
+  color: var(--gc-white);
+  padding: 22px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.admin-nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #CBD5E1;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+
+.admin-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--gc-white);
+}
+
+.admin-nav-btn.active {
+  background: var(--gc-emerald);
+  color: var(--gc-white);
+}
+
+.admin-main {
+  flex: 1;
+  padding: 26px 30px;
+  overflow-x: hidden;
+}
+
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.kpi-card {
+  background: var(--gc-white);
+  border: 1px solid var(--gc-border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-xs);
+}
+
+.kpi-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gc-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--gc-navy);
+  margin: 6px 0 4px;
+}
+
+.kpi-sub {
+  font-size: 12px;
+  color: var(--gc-emerald);
+  font-weight: 600;
+}
+
+.admin-panel {
+  background: var(--gc-white);
+  border: 1px solid var(--gc-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-xs);
+  margin-bottom: 20px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.admin-table th {
+  text-align: left;
+  padding: 11px 12px;
+  border-bottom: 2px solid var(--gc-border-light);
+  color: var(--gc-text-muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--gc-border-light);
+  color: var(--gc-text-primary);
+  vertical-align: middle;
+}
+
+.admin-btn-sm {
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-btn-approve {
+  background: var(--gc-emerald-soft);
+  color: var(--gc-emerald-hover);
+}
+
+.admin-btn-reject {
+  background: var(--gc-danger-bg);
+  color: var(--gc-danger);
+}
+
+/* Design System Documentation View */
+.ds-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 28px 24px 60px;
+}
+
+.ds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.swatch-card {
+  background: var(--gc-white);
+  border: 1px solid var(--gc-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+
+.swatch-color {
+  height: 84px;
+}
+
+.swatch-info {
+  padding: 12px 14px;
+}
+
+@media (max-width: 900px) {
+  .admin-shell {
+    flex-direction: column;
+  }
+  .admin-sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 10px 14px;
+  }
+  .admin-nav-btn {
+    white-space: nowrap;
+    width: auto;
+  }
+}
